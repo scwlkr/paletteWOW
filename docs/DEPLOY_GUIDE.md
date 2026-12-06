@@ -1,5 +1,10 @@
 # Deploying paletteWOW with Coolify
 
+The Octal8 deployment data was archived in December 2026. Its PostgreSQL dump
+was restored into a disposable PostgreSQL instance and its storage archive was
+verified. The domain and DNS zone are retained. The steps below record the
+historical deployment and recovery procedure.
+
 Coolify runs the Rails app and a standalone PostgreSQL 16 database on the front door. The database has no public port. Builds run on the workhorse and use a dedicated private registry repository. If a future dependency requires newer CPU features, use the front door for that build as described in the Octal8 architecture.
 
 The public address is https://palettewow.xyz. Coolify terminates HTTPS; Rails trusts the terminating proxy and allows the public host. The app health endpoint is `/up`. There is no SSH tunnel or separate Caddy deployment.
