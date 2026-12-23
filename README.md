@@ -1,7 +1,5 @@
 # paletteWOW
 
-[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
-
 A free, open-source color palette generator built with Rails, Hotwire, Stimulus, Tailwind CSS, and PostgreSQL.
 
 Generate palettes instantly, lock and adjust colors, reorder columns, undo changes, share a palette URL, and export PNG, PDF, SVG, CSS variables, or Tailwind configuration. No account is required.
